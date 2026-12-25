@@ -1,16 +1,13 @@
-## Hi there 👋
+# Nodzo AI
 
-<!--
-**nodzoai/nodzoai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Nodzo](https://www.nodzo.ai) turns SIM calls into transcripts, summaries and scores. It runs on Android and works in Hindi, English and Hinglish.
 
-Here are some ideas to get you started:
+For developers and admins:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[MCP server](https://www.nodzo.ai/mcp): ask Claude, ChatGPT or Cursor about your team's leads, calls and follow-ups, with read-only access.
+
+[Webhooks](https://www.nodzo.ai/integrations/webhooks): send call data to your own systems.
+
+[HubSpot](https://www.nodzo.ai/integrations/hubspot) and [Zoho CRM](https://www.nodzo.ai/integrations/zoho) integrations.
+
+Questions: support@nodzo.ai
